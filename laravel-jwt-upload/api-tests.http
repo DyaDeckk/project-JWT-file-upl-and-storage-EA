@@ -1,0 +1,70 @@
+### Untuk VS Code extension "REST Client" (humao.rest-client)
+@host = http://127.0.0.1:8000/api
+
+### 1. Register
+POST {{host}}/auth/register
+Content-Type: application/json
+Accept: application/json
+
+{
+  "name": "Nopdek",
+  "email": "nopdek@example.com",
+  "password": "password123",
+  "password_confirmation": "password123"
+}
+
+### 2. Login (copy access_token ke variabel di bawah)
+# @name login
+POST {{host}}/auth/login
+Content-Type: application/json
+Accept: application/json
+
+{
+  "email": "nopdek@example.com",
+  "password": "password123"
+}
+
+###
+@token = {{login.response.body.access_token}}
+
+### 3. Profil
+GET {{host}}/auth/me
+Authorization: Bearer {{token}}
+Accept: application/json
+
+### 4. Upload file (ganti ./contoh.pdf dengan file kamu)
+POST {{host}}/files
+Authorization: Bearer {{token}}
+Accept: application/json
+Content-Type: multipart/form-data; boundary=----Boundary
+
+------Boundary
+Content-Disposition: form-data; name="file"; filename="contoh.pdf"
+Content-Type: application/pdf
+
+< ./contoh.pdf
+------Boundary--
+
+### 5. List file
+GET {{host}}/files
+Authorization: Bearer {{token}}
+Accept: application/json
+
+### 6. Download file id 1
+GET {{host}}/files/1/download
+Authorization: Bearer {{token}}
+
+### 7. Hapus file id 1
+DELETE {{host}}/files/1
+Authorization: Bearer {{token}}
+Accept: application/json
+
+### 8. Refresh token
+POST {{host}}/auth/refresh
+Authorization: Bearer {{token}}
+Accept: application/json
+
+### 9. Logout
+POST {{host}}/auth/logout
+Authorization: Bearer {{token}}
+Accept: application/json
