@@ -124,25 +124,34 @@ A RESTful API built with **Laravel** that implements **JWT authentication**, **r
 ![Unauthorized](screenshots/unauthorized.png)
 
 ### RBAC — Forbidden for Non-Admin
-![Forbidden](screenshots/forbidden.png)
+![Forbidden](screenshots/forbiddenLogin.png)
 
-### Books — List
-![Books List](screenshots/books-list.png)
+### List
+![Books List](screenshots/listfile.png)
 
-### Books — Create with File Upload
-![Upload](screenshots/books-upload.png)
+### Create with File Upload
+![Upload](screenshots/upfile.jpeg)
 
-### Books — Update with File (PATCH)
-![Update](screenshots/books-update.png)
+### user
+![Update](screenshots/me.png)
 
-### Uploaded Image Displayed
-![Image](screenshots/uploaded-image.png)
+### Refresh Token
+![Image](screenshots/refresh_token.png)
 
-### Members CRUD
-![Members](screenshots/members.png)
+### log out
+![Members](screenshots/logout.png)
 
-### Borrow & Return Book
-![Borrow Return](screenshots/borrow-return.png)
+### invalid register
+![Borrow Return](screenshots/invalidRegister.png)
+
+### Download File (harus berbayar jadi tidak bisa menampilkan outputnya)
+![Borrow Return](screenshots/downloadFile.png)
+
+### Detail File
+![Borrow Return](screenshots/detailFile.png)
+
+### Delete file
+![Borrow Return](screenshots/delete.png)
 
 ---
 
