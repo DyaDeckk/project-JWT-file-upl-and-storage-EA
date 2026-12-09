@@ -148,7 +148,7 @@ A RESTful API built with **Laravel** that implements **JWT authentication**, **r
 ![Download](screenshots/downloadFile.png)
 
 ### Detail File
-![Detail File](screenshots/detailFile.png)
+![Detail File](screenshots/detailfile.png)
 
 ### Delete file
 ![Delete File](screenshots/delete.png)
