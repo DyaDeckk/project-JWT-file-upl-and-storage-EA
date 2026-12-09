@@ -115,7 +115,7 @@ A RESTful API built with **Laravel** that implements **JWT authentication**, **r
 ## Screenshots
 
 ### Register
-![Register](screenshot/register.png)
+![Register](screenshots/register.png)
 
 ### Login & JWT Token
 ![Login](screenshots/login.png)
