@@ -142,16 +142,16 @@ A RESTful API built with **Laravel** that implements **JWT authentication**, **r
 ![Members](screenshots/logout.png)
 
 ### invalid register
-![Borrow Return](screenshots/invalidRegister.png)
+![invalid](screenshots/invalidRegister.png)
 
 ### Download File (harus berbayar jadi tidak bisa menampilkan outputnya)
-![Borrow Return](screenshots/downloadFile.png)
+![Download](screenshots/downloadFile.png)
 
 ### Detail File
-![Borrow Return](screenshots/detailFile.png)
+![Detail File](screenshots/detailFile.png)
 
 ### Delete file
-![Borrow Return](screenshots/delete.png)
+![Delete File](screenshots/delete.png)
 
 ---
 
